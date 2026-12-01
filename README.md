@@ -12,7 +12,7 @@
 
 > Staff Full-Stack AI Engineer • Solution Architect • 0→1 Product Builder
 
-I'm a Software Engineer with **10+ years of experience** building production systems across **Frontend, Full-Stack Engineering, Distributed Systems, and AI**. Currently, I work at **Walmart Global Tech**, where I build and architect large-scale platforms used by teams across global markets.
+I'm a Staff Software Engineer with **10+ years of experience** building production systems across **Frontend, Full-Stack Engineering, Distributed Systems, and AI**. Currently, I work at **Walmart Global Tech**, where I build and architect large-scale platforms used by teams across global markets.
 
 My engineering journey started with building web and mobile products, evolved into frontend architecture and large-scale platforms, and now extends into **AI-native and Agentic AI systems**. I enjoy taking ideas from **0 → 1**: 
 **Problem → Architecture → Build → Ship → Measure → Iterate**
@@ -40,16 +40,17 @@ Building MCP servers, reusable AI skills and tool integrations that allow AI sys
 ### 🔎 BingeSearch
 A search experience for discovering what to watch next.
 One of my early 0→1 product experiments, built end-to-end from product idea to working web/PWA experience.
-🌐 https://www.bingesearch.com
+👉 https://www.bingesearch.com
 
 ### 🐾 Paws Off Screen Gatekeeper
 A browser productivity & screen-gating extension built from 0→1.
 A practical browser-extension project focused on controlling distracting or unwanted screen interactions.
-🔗 https://github.com/kapilraghuwanshi/paws-off-screen-gatekeeper
+👉 https://github.com/kapilraghuwanshi/paws-off-screen-gatekeeper
 
 ### 🌍 World Sync
 A real-time synchronization experiment for modern applications.
 Exploring how distributed applications can keep state synchronized across clients and services.
+👉 https://world-syncc.vercel.app/
 
 ### 🌍 𝗪𝗼𝗿𝗹𝗱 𝗧𝗼𝗽 𝗡𝗲𝘄𝘀 - 𝗥𝗲𝗮𝗱 𝘁𝗵𝗲 𝗯𝘂𝗹𝗹𝗲𝘁𝗶𝗻𝘀 𝗶𝗻 𝘀𝗵𝗼𝗿𝘁
 Android: https://goo.gl/TxUuUm
